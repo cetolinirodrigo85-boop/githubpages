@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santos Manjares - Menú Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0;
+            font-size: 1.2em;
+        }
+        nav {
+            background-color: #b71c1c;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffcc02;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .whatsapp-btn i {
+            margin-right: 5px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #d32f2f;
+            font-size: 2em;
+        }
+        .menu-item {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu-item h3 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+        .menu-item p {
+            margin: 5px 0;
+            color: #666;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #d32f2f;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        footer a {
+            color: #ffcc02;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .menu-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Santos Manjares</h1>
+        <p>Parrilla y comidas caseras</p>
+        <p>Dirección: Av. Corrientes 1234, Buenos Aires</p>
+        <a href="https://wa.me/5491123456789?text=Hola,%20quiero%20hacer%20un%20pedido%20o%20reserva" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Pedidos y Reservas
+        </a>
+    </header>
+
+    <nav>
+        <a href="#entradas">Entradas</a>
+        <a href="#parrilla">Parrilla</a>
+        <a href="#pastas">Pastas</a>
+        <a href="#ensaladas">Ensaladas</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#postres">Postres</a>
+    </nav>
+
+    <section id="entradas">
+        <h2>Entradas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Provoleta</h3>
+                <p>Queso provolone grillado con hierbas y aceite de oliva.</p>
+            </div>
+            <div class="price">$1500</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Empanadas de Carne</h3>
+                <p>Masa casera rellena de carne sazonada, al horno.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Chorizo Criollo</h3>
+                <p>Chorizo a la parrilla con chimichurri.</p>
+            </div>
+            <div class="price">$1800</div>
+        </div>
+    </section>
+
+    <section id="parrilla">
+        <h2>Parrilla</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Asado de Tira</h3>
+                <p>Corte de carne de res tierno, cocinado a la parrilla.</p>
+            </div>
+            <div class="price">$3500</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Vacio</h3>
+                <p>Corte jugoso de vaca, ideal para compartir.</p>
+            </div>
+            <div class="price">$3200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Pollo a la Parrilla</h3>
+                <p>Pollo entero marinado y asado con hierbas.</p>
+            </div>
+            <div class="price">$2800</div>
+        </div>
+    </section>
+
+    <section id="pastas">
+        <h2>Pastas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Fideos con Salsa Bolognesa</h3>
+                <p>Pasta casera con salsa de carne y queso parmesano.</p>
+            </div>
+            <div class="price">$2200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Canelones de Verdura</h3>
+                <p>Rellenos de espinaca y ricota, con salsa blanca.</p>
+            </div>
+            <div class="price">$2400</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ñoquis de Papa</h3>
+                <p>Ñoquis caseros con salsa de tomate y albahaca.</p>
+            </div>
+            <div class="price">$2100</div>
+        </div>
+    </section>
+
+    <section id="ensaladas">
+        <h2>Ensaladas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada Mixta</h3>
+                <p>Lechuga, tomate, cebolla y aderezo de oliva.</p>
+            </div>
+            <div class="price">$1600</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada César</h3>
+                <p>Lechuga romana, crutones, parmesano y aderezo césar.</p>
+            </div>
+            <div class="price">$1800</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada de Rúcula</h3>
+                <p>Rúcula fresca con nueces y vinagreta de miel.</p>
+            </div>
+            <div class="price">$1700</div>
+        </div>
+    </section>
+
+    <section id="bebidas">
+        <h2>Bebidas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Cerveza Quilmes</h3>
+                <p>Cerveza rubia argentina, refrescante.</p>
+            </div>
+            <div class="price">$800</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Vino Malbec</h3>
+                <p>Vino tinto argentino, copa.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Gaseosa Coca-Cola</h3>
+                <p>Refresco clásico, 500ml.</p>
+            </div>
+            <div class="price">$600</div>
+        </div>
+    </section>
+
+    <section id="postres">
+        <h2>Postres</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Flan Casero</h3>
+                <p>Flan de vainilla con caramelo y crema.</p>
+            </div>
+            <div class="price">$1400</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Torta de Chocolate</h3>
+                <p>Torta húmeda con ganache de chocolate.</p>
+            </div>
+            <div class="price">$1600</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Helado Artesanal</h3>
+                <p>Helado de vainilla o chocolate, porción.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5491123456789?text=Hola,%20quiero%20hacer%20un%20pedido%20o%20reserva" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p>Horarios: Lunes a Domingo de 12:00 a 23:00</p>
+        <p>Teléfono: +54 9 11 2345-6789</p>
+        <p>Instagram: <a href="https://instagram.com/santosmanjares" target="_blank">@santosmanjares</a></p>
+        <p>Ubicación: <a href="https://maps.google.com/?q=Av.+Corrientes+1234,+Buenos+Aires" target="_blank">Ver en Google Maps</a></p>
+    </footer>
+
+    <script>
+        // JavaScript simple para smooth scroll en anclas
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santos Manjares - Menú Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #d32f2f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        header p {
+            margin: 5px 0;
+            font-size: 1.2em;
+        }
+        nav {
+            background-color: #b71c1c;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ffcc02;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .whatsapp-btn i {
+            margin-right: 5px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #d32f2f;
+            font-size: 2em;
+        }
+        .menu-item {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .menu-item h3 {
+            margin: 0;
+            font-size: 1.5em;
+        }
+        .menu-item p {
+            margin: 5px 0;
+            color: #666;
+        }
+        .menu-item .price {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #d32f2f;
+        }
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 24px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 1000;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        footer p {
+            margin: 5px 0;
+        }
+        footer a {
+            color: #ffcc02;
+            text-decoration: none;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            .menu-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Santos Manjares</h1>
+        <p>Parrilla y comidas caseras</p>
+        <p>Dirección: Av. Corrientes 1234, Buenos Aires</p>
+        <a href="https://wa.me/5491123456789?text=Hola,%20quiero%20hacer%20un%20pedido%20o%20reserva" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Pedidos y Reservas
+        </a>
+    </header>
+
+    <nav>
+        <a href="#entradas">Entradas</a>
+        <a href="#parrilla">Parrilla</a>
+        <a href="#pastas">Pastas</a>
+        <a href="#ensaladas">Ensaladas</a>
+        <a href="#bebidas">Bebidas</a>
+        <a href="#postres">Postres</a>
+    </nav>
+
+    <section id="entradas">
+        <h2>Entradas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Provoleta</h3>
+                <p>Queso provolone grillado con hierbas y aceite de oliva.</p>
+            </div>
+            <div class="price">$1500</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Empanadas de Carne</h3>
+                <p>Masa casera rellena de carne sazonada, al horno.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Chorizo Criollo</h3>
+                <p>Chorizo a la parrilla con chimichurri.</p>
+            </div>
+            <div class="price">$1800</div>
+        </div>
+    </section>
+
+    <section id="parrilla">
+        <h2>Parrilla</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Asado de Tira</h3>
+                <p>Corte de carne de res tierno, cocinado a la parrilla.</p>
+            </div>
+            <div class="price">$3500</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Vacio</h3>
+                <p>Corte jugoso de vaca, ideal para compartir.</p>
+            </div>
+            <div class="price">$3200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Pollo a la Parrilla</h3>
+                <p>Pollo entero marinado y asado con hierbas.</p>
+            </div>
+            <div class="price">$2800</div>
+        </div>
+    </section>
+
+    <section id="pastas">
+        <h2>Pastas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Fideos con Salsa Bolognesa</h3>
+                <p>Pasta casera con salsa de carne y queso parmesano.</p>
+            </div>
+            <div class="price">$2200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Canelones de Verdura</h3>
+                <p>Rellenos de espinaca y ricota, con salsa blanca.</p>
+            </div>
+            <div class="price">$2400</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ñoquis de Papa</h3>
+                <p>Ñoquis caseros con salsa de tomate y albahaca.</p>
+            </div>
+            <div class="price">$2100</div>
+        </div>
+    </section>
+
+    <section id="ensaladas">
+        <h2>Ensaladas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada Mixta</h3>
+                <p>Lechuga, tomate, cebolla y aderezo de oliva.</p>
+            </div>
+            <div class="price">$1600</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada César</h3>
+                <p>Lechuga romana, crutones, parmesano y aderezo césar.</p>
+            </div>
+            <div class="price">$1800</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Ensalada de Rúcula</h3>
+                <p>Rúcula fresca con nueces y vinagreta de miel.</p>
+            </div>
+            <div class="price">$1700</div>
+        </div>
+    </section>
+
+    <section id="bebidas">
+        <h2>Bebidas</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Cerveza Quilmes</h3>
+                <p>Cerveza rubia argentina, refrescante.</p>
+            </div>
+            <div class="price">$800</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Vino Malbec</h3>
+                <p>Vino tinto argentino, copa.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Gaseosa Coca-Cola</h3>
+                <p>Refresco clásico, 500ml.</p>
+            </div>
+            <div class="price">$600</div>
+        </div>
+    </section>
+
+    <section id="postres">
+        <h2>Postres</h2>
+        <div class="menu-item">
+            <div>
+                <h3>Flan Casero</h3>
+                <p>Flan de vainilla con caramelo y crema.</p>
+            </div>
+            <div class="price">$1400</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Torta de Chocolate</h3>
+                <p>Torta húmeda con ganache de chocolate.</p>
+            </div>
+            <div class="price">$1600</div>
+        </div>
+        <div class="menu-item">
+            <div>
+                <h3>Helado Artesanal</h3>
+                <p>Helado de vainilla o chocolate, porción.</p>
+            </div>
+            <div class="price">$1200</div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5491123456789?text=Hola,%20quiero%20hacer%20un%20pedido%20o%20reserva" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <p>Horarios: Lunes a Domingo de 12:00 a 23:00</p>
+        <p>Teléfono: +54 9 11 2345-6789</p>
+        <p>Instagram: <a href="https://instagram.com/santosmanjares" target="_blank">@santosmanjares</a></p>
+        <p>Ubicación: <a href="https://maps.google.com/?q=Av.+Corrientes+1234,+Buenos+Aires" target="_blank">Ver en Google Maps</a></p>
+    </footer>
+
+    <script>
+        // JavaScript simple para smooth scroll en anclas
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
